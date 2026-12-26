@@ -1,0 +1,324 @@
+/* ---------- Переменные ---------- */
+:root {
+  --color-primary: #1f3a5f;
+  --color-accent: #4fc3f7;
+  --color-warm: #ffb74d;
+  --color-text: #1e2a3a;
+  --color-muted: #5b6b7f;
+  --color-bg: #f5f7fa;
+  --color-white: #ffffff;
+  --font-base: "Inter", Arial, sans-serif;
+  --font-heading: "Montserrat", Arial, sans-serif;
+  --radius: 14px;
+}
+
+/* ---------- Базовые стили ---------- */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: var(--font-base);
+  font-size: 17px;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section {
+  padding: 72px 0;
+}
+
+.section__title {
+  margin-bottom: 36px;
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-align: center;
+}
+
+/* ---------- Блок button ---------- */
+.button {
+  display: inline-block;
+  padding: 14px 28px;
+  border: 2px solid var(--color-accent);
+  border-radius: 999px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  background: var(--color-accent);
+  color: var(--color-primary);
+  transition: background 0.2s, color 0.2s;
+}
+.button:hover {
+  background: var(--color-white);
+}
+.button--outline {
+  background: transparent;
+  color: var(--color-white);
+}
+.button--outline:hover {
+  background: var(--color-white);
+  color: var(--color-primary);
+}
+.button--small {
+  padding: 8px 20px;
+  font-size: 15px;
+}
+
+/* ---------- Блок header ---------- */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 70px;
+}
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.header__logo-img {
+  width: 36px;
+  height: 36px;
+}
+.header__logo-text {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* ---------- Блок nav ---------- */
+.nav__list {
+  display: flex;
+  gap: 28px;
+}
+.nav__link {
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+.nav__link:hover {
+  border-color: var(--color-accent);
+}
+
+/* ---------- Блок hero ---------- */
+.hero {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  padding: 72px 20px;
+}
+.hero__title {
+  margin-bottom: 20px;
+  font-family: var(--font-heading);
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+.hero__text {
+  margin-bottom: 32px;
+  font-size: 19px;
+  color: #d5e3f3;
+}
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.hero__image {
+  width: 100%;
+  border-radius: var(--radius);
+}
+
+/* ---------- Блок services и card ---------- */
+.services__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.card {
+  padding: 32px 24px;
+  border-radius: var(--radius);
+  background: var(--color-white);
+  box-shadow: 0 4px 16px rgba(31, 58, 95, 0.08);
+}
+.card__icon {
+  width: 56px;
+  height: 56px;
+  margin-bottom: 20px;
+}
+.card__title {
+  margin-bottom: 10px;
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+.card__text {
+  color: var(--color-muted);
+}
+
+/* ---------- Блок advantages и stat ---------- */
+.advantages {
+  background: var(--color-white);
+}
+.advantages__list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  text-align: center;
+}
+.stat__value {
+  font-family: var(--font-heading);
+  font-size: 44px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+.stat__label {
+  margin-top: 6px;
+  color: var(--color-muted);
+}
+
+/* ---------- Блок team и member ---------- */
+.team__list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+.member {
+  text-align: center;
+}
+.member__photo {
+  width: 160px;
+  height: 160px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.member__name {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+.member__role {
+  color: var(--color-muted);
+}
+
+/* ---------- Блок contacts и form ---------- */
+.contacts {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+.contacts__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+.contacts__title {
+  margin-bottom: 20px;
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 700;
+}
+.contacts__item {
+  margin-bottom: 12px;
+}
+.contacts__link {
+  border-bottom: 2px solid var(--color-accent);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.form__input {
+  padding: 14px 16px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  background: var(--color-white);
+  color: var(--color-text);
+}
+.form__input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+.form__input--textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* ---------- Блок footer ---------- */
+.footer {
+  padding: 20px 0;
+  background: #172c48;
+  color: #b7c6da;
+  font-size: 15px;
+  text-align: center;
+}
+
+/* ---------- Адаптив ---------- */
+@media (max-width: 900px) {
+  .hero__inner,
+  .contacts__inner {
+    grid-template-columns: 1fr;
+  }
+  .services__list {
+    grid-template-columns: 1fr;
+  }
+  .advantages__list,
+  .team__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hero__title {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 640px) {
+  .header__inner {
+    flex-wrap: wrap;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  .nav__list {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .header__button {
+    display: none;
+  }
+  .section {
+    padding: 48px 0;
+  }
+  .section__title,
+  .contacts__title {
+    font-size: 26px;
+  }
+  .hero__inner {
+    padding-top: 44px;
+    padding-bottom: 44px;
+  }
+}
